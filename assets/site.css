@@ -130,3 +130,4 @@ main > section { max-width: 1120px; margin: 0 auto; padding: clamp(56px, 8vw, 96
 }
 @media (prefers-reduced-motion: reduce) { .wave { animation: none; } html { scroll-behavior: auto; } }
 .mmt__shot img { object-fit: cover; object-position: left top; }
+.logo:nth-child(3) img { max-width: 240px; max-height: 48px; }
