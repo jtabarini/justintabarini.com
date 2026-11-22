@@ -3,18 +3,9 @@
 Static bio site, hosted on GitHub Pages.
 
 ## Photos
-Drop images into `assets/photos/` with these names (empty slots show a soft placeholder until then):
-
-| File | Where it shows |
-|---|---|
-| `headshot.jpg` | Top of the page, next to the intro (the waterfall photo) |
-| `machu-picchu.jpg` | "Off the clock" gallery |
-| `tuscany.jpg` | "Off the clock" gallery |
-| `concert.jpg` | "Off the clock" gallery |
-| `nyc-dinner.jpg` | "Off the clock" gallery |
-| `mmt-screenshot.png` | Next to the MMT Tool section |
-
-Resize to about 1200px on the long side before committing.
+1. Drop originals (any name, any size) into `photos-originals/`. That folder is git-ignored, so full-size originals never get published.
+2. Run `python3 scripts/build_photos.py`. It writes web copies to `assets/photos/` with clean lowercase names, resized to 1600px, rotated correctly, and with GPS/location and camera data removed.
+3. Edit `assets/photos.js` to choose the headshot, the MMT screenshot, and which gallery photos show (in order, with captions). Photos not listed there never appear.
 
 ## Preview locally
 Open `index.html` in a browser, or run `python3 -m http.server 8003`.

@@ -30,9 +30,7 @@
   <main id="top">
     <!-- 1. About -->
     <section class="hero" id="about">
-      <figure class="hero__photo photo" data-label="headshot.jpg">
-        <img src="assets/photos/headshot.jpg" alt="Justin smiling in front of a waterfall" onerror="this.parentElement.classList.add('photo--empty');this.remove()">
-      </figure>
+      <figure class="hero__photo photo" data-slot="headshot"></figure>
       <div class="hero__text">
         <p class="eyebrow">Marketing analytics · New York</p>
         <h1>Hey, I'm Justin <span class="wave" aria-hidden="true">👋</span></h1>
@@ -100,32 +98,13 @@
           <span class="fine">Signs you in as an analyst at <strong>JT's Electronics</strong>, a made-up company with made-up data. No password, and it's read-only, so click around.</span>
         </div>
       </div>
-      <figure class="mmt__shot photo" data-label="mmt-screenshot.png">
-        <img src="assets/photos/mmt-screenshot.png" alt="Screenshot of the MMT Tool showing a test readout" onerror="this.parentElement.classList.add('photo--empty');this.remove()">
-      </figure>
+      <figure class="mmt__shot photo" data-slot="mmt"></figure>
     </section>
 
     <!-- 4. Photos -->
     <section class="life" id="life">
       <h2 class="section-title">Off the clock</h2>
-      <div class="gallery">
-        <figure class="photo" data-label="machu-picchu.jpg">
-          <img src="assets/photos/machu-picchu.jpg" alt="Justin and a friend at Machu Picchu" loading="lazy" onerror="this.parentElement.classList.add('photo--empty');this.remove()">
-          <figcaption>Made it to Machu Picchu</figcaption>
-        </figure>
-        <figure class="photo" data-label="tuscany.jpg">
-          <img src="assets/photos/tuscany.jpg" alt="Justin with a spritz at Borgo San Vincenzo in Italy" loading="lazy" onerror="this.parentElement.classList.add('photo--empty');this.remove()">
-          <figcaption>Aperitivo hour in Italy</figcaption>
-        </figure>
-        <figure class="photo" data-label="concert.jpg">
-          <img src="assets/photos/concert.jpg" alt="Justin at a live concert" loading="lazy" onerror="this.parentElement.classList.add('photo--empty');this.remove()">
-          <figcaption>Somewhere near the front row</figcaption>
-        </figure>
-        <figure class="photo" data-label="nyc-dinner.jpg">
-          <img src="assets/photos/nyc-dinner.jpg" alt="Justin out to dinner in New York" loading="lazy" onerror="this.parentElement.classList.add('photo--empty');this.remove()">
-          <figcaption>Another New York dinner</figcaption>
-        </figure>
-      </div>
+      <div class="gallery" id="gallery"></div>
     </section>
 
     <!-- 5. Contact -->
@@ -139,6 +118,8 @@
   </main>
 
   <footer class="footer">© <span id="year">2026</span> Justin Tabarini · New York</footer>
+  <script src="assets/photos.js"></script>
+  <script src="assets/photos-render.js"></script>
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>

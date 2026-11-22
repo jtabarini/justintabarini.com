@@ -90,7 +90,7 @@ main > section { max-width: 1120px; margin: 0 auto; padding: clamp(56px, 8vw, 96
 
 /* MMT */
 .mmt { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(32px, 5vw, 64px); align-items: center; }
-.mmt__shot { aspect-ratio: 4 / 3; box-shadow: 0 18px 40px rgba(29, 36, 51, 0.12); border: 1px solid var(--line); }
+.mmt__shot { aspect-ratio: 16 / 9; background: #14161c; box-shadow: 0 18px 40px rgba(29, 36, 51, 0.12); border: 1px solid var(--line); }
 .ticks { padding: 0; margin: 0 0 24px; list-style: none; }
 .ticks li { padding-left: 28px; position: relative; margin-bottom: 8px; color: #2c3445; }
 .ticks li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
@@ -99,7 +99,7 @@ main > section { max-width: 1120px; margin: 0 auto; padding: clamp(56px, 8vw, 96
 
 /* Gallery */
 .life { border-top: 1px solid var(--line); }
-.gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 18px; }
 .gallery .photo { aspect-ratio: 3 / 4; }
 .gallery .photo:nth-child(odd) { transform: rotate(-1.2deg); }
 .gallery .photo:nth-child(even) { transform: rotate(1.2deg) translateY(14px); }
@@ -129,3 +129,4 @@ main > section { max-width: 1120px; margin: 0 auto; padding: clamp(56px, 8vw, 96
   .logo { height: 70px; }
 }
 @media (prefers-reduced-motion: reduce) { .wave { animation: none; } html { scroll-behavior: auto; } }
+.mmt__shot img { object-fit: contain; }
