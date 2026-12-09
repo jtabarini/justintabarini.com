@@ -71,19 +71,20 @@
       <div class="mmt__text">
         <h2>The MMT Tool</h2>
         <p>
-          Matched market tests are one of the best ways to measure what marketing actually does, but
-          running one usually means a lot of R scripts and a lot of spreadsheets. So I built a tool for it.
+          Matched market tests are one of the best ways to measure the incremental impact of marketing
+          over a specific period. There are some great open-source tools for running them, but they take
+          a lot of R scripts and a lot of spreadsheets. So I built a tool to make it simple.
         </p>
         <p>
           The MMT Tool is a web app wrapped around <strong>GeoLift</strong>, Meta's open-source library
-          for geo-based lift testing. You upload sales by zip code, and it walks you through the whole
-          test: pick your markets, run a power analysis, lock the design, then read out the lift and
-          iROAS by channel once the test is done.
+          for geo-based lift testing. You upload your sales, and it walks you through the whole test:
+          pick your markets, run a power analysis, lock the design, then read out the lift and iROAS by
+          channel once the test is done.
         </p>
         <ul class="ticks">
           <li>Market selection and power analysis built on GeoLift's synthetic control</li>
-          <li>Holdout and growth tests, with spend tracked for test vs. control</li>
-          <li>Readouts by channel: lift, confidence intervals, and incremental ROAS</li>
+          <li>Flexible market design: exclude any market, or limit the test to just the ones you pick</li>
+          <li>Readouts by product category and sales channel</li>
         </ul>
         <div class="mmt__cta">
           <a class="btn btn--primary" href="https://geolift.justintabarini.com/demo">Try the demo ↗</a>
